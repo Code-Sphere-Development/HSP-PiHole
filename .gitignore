@@ -1,0 +1,6 @@
+/plugin/plugin-pihole
+/dist/
+/go.work
+/go.work.sum
+/HSP-PiHole
+/plugin-pihole

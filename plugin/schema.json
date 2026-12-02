@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "url"
+  ],
+  "properties": {
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "title": "pihole.config.url"
+    },
+    "password": {
+      "type": "string",
+      "format": "password",
+      "title": "pihole.config.password"
+    },
+    "poll_seconds": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 3600,
+      "default": 30,
+      "title": "pihole.config.poll_seconds"
+    },
+    "verify_tls": {
+      "type": "boolean",
+      "default": true,
+      "title": "pihole.config.verify_tls"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "pihole.config.url": "Address of the Pi-hole (http or https, e.g. http://pi.hole or https://192.168.1.2:8443)",
+  "pihole.config.password": "Password or app password (Pi-hole v6, empty without password protection) or API token (Pi-hole v5)",
+  "pihole.config.poll_seconds": "Polling interval in seconds (10–3600)",
+  "pihole.config.verify_tls": "Verify the TLS certificate (turn off for a self-signed certificate)"
+}
